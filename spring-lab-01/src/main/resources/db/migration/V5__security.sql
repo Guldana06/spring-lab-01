@@ -1,8 +1,8 @@
-create table app_user (create table app_user (
-    id            bigserial primary key,
-    username      varchar(60)  not null unique,
-    password_hash varchar(100) not null,
-    enabled       boolean      not null default true
+create table app_user (
+                          id            bigserial primary key,
+                          username      varchar(60)  not null unique,
+                          password_hash varchar(100) not null,
+                          enabled       boolean      not null default true
 );
 
 create table user_role (
